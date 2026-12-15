@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>..\LoadShedWatch.App\icon.ico</ApplicationIcon>
+    <AssemblyName>LoadShedWatch-Setup</AssemblyName>
+    <RootNamespace>LoadShedWatch.Setup</RootNamespace>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,26 @@
+# Build output (regenerable with build-setup.ps1)
+bin/
+obj/
+dist/
+publish/
+
+# Visual Studio / Rider
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Debug symbols / misc build artifacts
+*.pdb
+*.cache
+*.tmp
+*.log
+
+# Release package (attached to GitHub Releases, not committed)
+/LoadShedWatch-Setup-*.zip
+
+# SQLite runtime data (app data lives in %ProgramData%\LoadShedWatch)
+data.db
+data.db-*
+backups/
