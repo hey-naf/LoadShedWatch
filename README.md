@@ -17,7 +17,13 @@ No network. No telemetry. Everything stays in `%ProgramData%\LoadShedWatch\data.
 
 ![LoadShedWatch outage history](screenshots/history.png)
 
-*Screenshots use demo data.*
+The app stays in the system tray next to the clock — click the lightning icon any time to open the dashboard:
+
+<div align="center">
+  <img src="screenshots/tray.png" alt="LoadShedWatch lightning icon in the Windows system tray" width="251">
+</div>
+
+*Dashboard and history screenshots use demo data.*
 
 ## Features
 
