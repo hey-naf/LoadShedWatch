@@ -11,6 +11,14 @@ actually on and watched.
 
 No network. No telemetry. Everything stays in `%ProgramData%\LoadShedWatch\data.db`.
 
+## Screenshots
+
+![LoadShedWatch dashboard — risk cards and chance-of-cut-per-hour chart](screenshots/dashboard.png)
+
+![LoadShedWatch outage history](screenshots/history.png)
+
+*Screenshots use demo data.*
+
 ## Features
 
 - **Recorder service** (~8 MB RAM, 0% CPU): 1-minute heartbeat with boot-id
